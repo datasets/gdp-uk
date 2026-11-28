@@ -38,7 +38,7 @@
   "sources": [
     {
       "homepage": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/qna",
-      "name": "Gross Domestic Product: chained volume measures: Seasonally adjusted \u00a3m",
+      "name": "Gross Domestic Product: chained volume measures: Seasonally adjusted £m",
       "path": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/abmi/qna",
       "title": "Office for National Statistics (UK) - GDP Time Series"
     }
@@ -65,5 +65,11 @@
       }
     }
   ],
-  "collection": "economic-data"
+  "collection": "economic-data",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "status": "monitored"
 }
