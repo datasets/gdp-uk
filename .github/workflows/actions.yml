@@ -44,9 +44,10 @@ jobs:
 
     - name: Commit and Push changes
       run: |
-        git diff --quiet && echo "No changes to commit" || (
+        git diff --quiet -- data && echo "No changes to commit" || (
           git add data &&
           git commit -m "${{ env.CI_COMMIT_MESSAGE }}" &&
+          git pull --rebase origin main &&
           git push origin main
         )
       env:
