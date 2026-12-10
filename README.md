@@ -1,27 +1,27 @@
-<a className="gh-badge" href="https://datahub.io/core/gdp-uk"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
-
-UK Real GDP since 1948 from the Office of National Statistics.
+Annual UK real gross domestic product from the Office for National Statistics, measured as a seasonally adjusted chained volume series in millions of pounds (ONS series ABMI).
 
 ## Data
 
-Annual and quarterly data in "data/data.csv" The GDP measure is a chained volume measure and is
-seasonally adjusted.
+`data/data.csv` contains annual observations from 1948 to 2025. The source also publishes quarterly observations; this package selects only the annual rows.
 
-Extracted from [https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/qna](https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/qna)
+- `date`: calendar year represented as December 31 in ISO date format. This is an annual observation, not a reading for that day.
+- `GDP`: gross domestic product in millions of pounds, using the source's seasonally adjusted chained volume measure. This measures real output rather than current-price GDP; it is not gross value added at basic prices.
 
-## Preparation 
+The ONS can revise earlier observations and change the reference year of its chained volume series. Do not combine values from different source vintages without checking their basis. Missing observations are not zero.
 
-Process is recorded and automated in 2 bash scripts:
+## Source and licence
+
+Source: [Office for National Statistics, Gross Domestic Product: chained volume measures: Seasonally adjusted £m, ABMI](https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/qna), from the Quarterly National Accounts dataset. Credit the Office for National Statistics when reusing the data.
+
+The maintainers dedicate their packaging under the [Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/). ONS source material is available under the [Open Government Licence](https://www.ons.gov.uk/methodology/geography/licences), except where otherwise stated.
+
+## Preparation and upkeep
+
+Run from the repository root with Python 3 and the `requests` package installed:
+
 ```bash
-scripts/download.sh
-scripts/extract.sh
+python -m pip install requests
+bash scripts/process.sh
 ```
 
-## Automation
-
-This dataset is automatically updates monthly on the datahub.io site: [http://datahub.io/core/gdp-uk](http://datahub.io/core/gdp-uk)
-
-## License
-
-Such small amounts of data that believe there are no underlying rights and
-hence have provided under the Public Domain Dedication License.
+The script downloads ABMI from the ONS, selects annual observations and writes `data/data.csv`. It does not rewrite package metadata. The existing GitHub Actions workflow runs monthly and applies the shared DataPressr data gate before committing data changes. Monthly checks do not imply monthly observations or new source values every month.

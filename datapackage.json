@@ -15,10 +15,11 @@
           {
             "name": "date",
             "type": "date",
-            "format": "%Y-%m-%d"
+            "format": "%Y-%m-%d",
+            "description": "Calendar year represented by December 31; an annual observation, not a daily reading."
           },
           {
-            "description": "Gross Value Added at basic prices: chained volume measures: Seasonally adjusted. Millions of GBP. ABMI variable in ONS source.",
+            "description": "Annual gross domestic product: seasonally adjusted chained volume measure, in millions of pounds. ONS series ABMI; not current-price GDP or gross value added.",
             "name": "GDP",
             "type": "number"
           }
@@ -71,5 +72,6 @@
     "refresh": "monthly",
     "workflow": ".github/workflows/actions.yml"
   },
-  "status": "monitored"
+  "status": "monitored",
+  "description": "Annual UK gross domestic product in millions of pounds, measured as a seasonally adjusted chained volume series, from the Office for National Statistics (ABMI)."
 }
