@@ -54,7 +54,8 @@
   "views": [
     {
       "name": "graph",
-      "title": "UK real GDP since 1948",
+      "title": "The UK economy is more than six times the size it was in 1948",
+      "description": "UK real GDP, trillions of pounds a year.",
       "resourceName": "annual",
       "specType": "vega-lite",
       "spec": {
