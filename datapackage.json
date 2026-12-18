@@ -64,7 +64,7 @@
         "height": 340,
         "mark": {
           "type": "line",
-          "color": "#1d4ed8",
+          "color": "#111827",
           "strokeWidth": 1.8
         },
         "encoding": {
@@ -101,5 +101,5 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "status": "monitored",
-  "description": "Annual UK gross domestic product in millions of pounds, measured as a seasonally adjusted chained volume series, from the Office for National Statistics (ABMI)."
+  "description": "UK real GDP was £2.9 trillion in 2025, 6.3 times its 1948 level of £470 billion. Annual UK gross domestic product, seasonally adjusted chained volume measure in millions of pounds, from the Office for National Statistics (series ABMI)."
 }

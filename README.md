@@ -1,4 +1,4 @@
-Annual UK real gross domestic product from the Office for National Statistics, measured as a seasonally adjusted chained volume series in millions of pounds (ONS series ABMI).
+UK real GDP was £2.9 trillion in 2025, 6.3 times its 1948 level of £470 billion. Annual UK real gross domestic product from the Office for National Statistics, measured as a seasonally adjusted chained volume series in millions of pounds (ONS series ABMI).
 
 ## Data
 
