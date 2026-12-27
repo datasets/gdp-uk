@@ -46,14 +46,9 @@
   ],
   "licenses": [
     {
-      "name": "OGL-UK-3.0",
-      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-      "title": "Open Government Licence v3.0 (the ONS data)"
-    },
-    {
       "name": "ODC-PDDL-1.0",
       "path": "http://opendatacommons.org/licenses/pddl/",
-      "title": "Open Data Commons Public Domain Dedication and License v1.0 (the packaging)"
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
     }
   ],
   "views": [
