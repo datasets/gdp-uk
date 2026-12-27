@@ -101,5 +101,5 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "status": "monitored",
-  "description": "UK real GDP was £2.9 trillion in 2025, measured in 2024 prices, 6.3 times its 1948 level of £470 billion. Annual UK gross domestic product, seasonally adjusted chained volume measure in millions of pounds, from the Office for National Statistics (series ABMI)."
+  "description": "UK real GDP was £2.9 trillion in 2025, 6.3 times its 1948 level of £470 billion. Annual UK gross domestic product, seasonally adjusted chained volume measure in millions of pounds, from the Office for National Statistics (series ABMI)."
 }
