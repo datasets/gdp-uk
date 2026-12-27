@@ -1,11 +1,11 @@
-UK real GDP was £2.9 trillion in 2025, 6.3 times its 1948 level of £470 billion. Annual UK real gross domestic product from the Office for National Statistics, measured as a seasonally adjusted chained volume series in millions of pounds (ONS series ABMI).
+UK real GDP was £2.9 trillion in 2025, measured in 2024 prices, 6.3 times its 1948 level of £470 billion. Annual UK real gross domestic product from the Office for National Statistics, measured as a seasonally adjusted chained volume series in millions of pounds (ONS series ABMI).
 
 ## Data
 
 `data/data.csv` contains annual observations from 1948 to 2025. The source also publishes quarterly observations; this package selects only the annual rows.
 
 - `date`: calendar year represented as December 31 in ISO date format. This is an annual observation, not a reading for that day.
-- `GDP`: gross domestic product in millions of pounds, using the source's seasonally adjusted chained volume measure. This measures real output rather than current-price GDP; it is not gross value added at basic prices.
+- `GDP`: gross domestic product in millions of pounds, using the source's seasonally adjusted chained volume measure. This measures real output, in 2024 prices as of December 2026, rather than current-price GDP; it is not gross value added at basic prices.
 
 The ONS can revise earlier observations and change the reference year of its chained volume series. Do not combine values from different source vintages without checking their basis. Missing observations are not zero.
 

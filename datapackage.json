@@ -46,9 +46,14 @@
   ],
   "licenses": [
     {
+      "name": "OGL-UK-3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "title": "Open Government Licence v3.0 (the ONS data)"
+    },
+    {
       "name": "ODC-PDDL-1.0",
       "path": "http://opendatacommons.org/licenses/pddl/",
-      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+      "title": "Open Data Commons Public Domain Dedication and License v1.0 (the packaging)"
     }
   ],
   "views": [
@@ -101,5 +106,5 @@
     "workflow": ".github/workflows/actions.yml"
   },
   "status": "monitored",
-  "description": "UK real GDP was £2.9 trillion in 2025, 6.3 times its 1948 level of £470 billion. Annual UK gross domestic product, seasonally adjusted chained volume measure in millions of pounds, from the Office for National Statistics (series ABMI)."
+  "description": "UK real GDP was £2.9 trillion in 2025, measured in 2024 prices, 6.3 times its 1948 level of £470 billion. Annual UK gross domestic product, seasonally adjusted chained volume measure in millions of pounds, from the Office for National Statistics (series ABMI)."
 }
